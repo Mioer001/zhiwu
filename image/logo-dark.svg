@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120" fill="none" role="img" aria-label="知物科技 ZHIWU TECHNOLOGY">
+  <defs>
+    <linearGradient id="zwBg" x1="8" y1="8" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0059F9"/>
+      <stop offset=".55" stop-color="#4F6BFF"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(6 6) scale(.9)">
+    <rect width="120" height="120" rx="28" fill="url(#zwBg)"/>
+    <path d="M32 34h56L32 86h56" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M50 50 72 60 50 70Z" fill="#22D3EE"/>
+  </g>
+  <path d="M130 32v56" stroke="#0B1B3A" stroke-opacity=".16" stroke-width="1.5"/>
+  <g font-family="Arial, Helvetica, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="150" y="61" font-size="48" font-weight="700" letter-spacing="4" fill="#0B1B3A">ZHIWU</text>
+    <text x="152" y="89" font-size="20" font-weight="500" letter-spacing="8" fill="#475467">知物科技</text>
+    <text x="152" y="108" font-size="10.5" font-weight="500" letter-spacing="2.6" fill="#0059F9">AI COMIC DRAMA FACTORY</text>
+  </g>
+</svg>
